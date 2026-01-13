@@ -1,0 +1,10 @@
+{
+  "name": "seaside-travel-vegas899-landing",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static promotional landing page for Seaside Travel Las Vegas cruise package from £899.",
+  "scripts": {
+    "dev": "python3 -m http.server 8080",
+    "serve": "python3 -m http.server 8080"
+  }
+}
